@@ -1,4 +1,3 @@
-Hello, nice to meet you.
-I sent you request but no reply.
-could you add me?
-My sky id is naravila (name: Yu XiaoLi)
+My skype id is naravila (name: Yu XiaoLi)
+could you send me skype request?
+we can chat there.
