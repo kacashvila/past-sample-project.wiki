@@ -1,3 +1,3 @@
-this is my profile url.
+jonmr0727@outlook.com
 
-https://www.freelancer.com/u/naravila
+this is my hangout email address.
