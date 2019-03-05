@@ -1,1 +1,3 @@
-the project has been deleted.
+lovekite612@outlook.com
+
+this is my email address.
